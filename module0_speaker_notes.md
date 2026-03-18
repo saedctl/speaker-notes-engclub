@@ -8,12 +8,18 @@
 
 *Short section intro — set the tone before diving in.*
 
-→ This is the opening moment. Take a breath, look at the audience, and say something like: *"Before we get into firewalls, threat models, and cloud security — we need to talk about the floor. The technical floor. Because in my experience, that's where most people quietly fall behind."*
-
-→ Module 0 is different from what most courses do. Most courses assume you already know how a terminal works, how Linux is structured, what Git is for. This one doesn't make that assumption. This one builds it with you.
-
-→ Frame the energy for the room: *"Think of this module as your orientation day. The goal isn't to overwhelm you with new content. The goal is to make sure the content that comes after this doesn't feel like a foreign language."*
-
+Hey — welcome.
+Before we get into anything, I want to say something that most courses don't say at the start.
+This is going to be hard sometimes. Not impossible — but hard. And if you've never worked in IT before, there are going to be moments in this program where you look at something on your screen and think: I have no idea what I'm looking at.
+That's normal. That's expected. And that's exactly why this module exists.
+Most security courses assume you already know how a terminal works. They assume you've used Git before. They assume Linux doesn't feel foreign to you. And then they wonder why beginners fall behind three weeks in.
+This program doesn't make that assumption.
+Module 0 is here to build the floor — the technical foundation that everything else sits on. Operating systems. The command line. Version control. Networking basics. Cloud fundamentals. Not because these are security topics — they're not. But because without them, the security content that follows is going to feel like a foreign language.
+So here's what I'm asking from you for this module.
+Don't rush it. Don't skip ahead because something feels too basic. And don't measure yourself against where you think you should be. Measure yourself against where you were when you started.
+You don't need a background in IT to do this work. You need patience, consistency, and the willingness to sit with confusion long enough for clarity to arrive. That's it.
+If you have those three things — you're ready.
+Let's begin.
 ---
 
 ## Slide 2: TECHNICAL READINESS — Title Slide
